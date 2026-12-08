@@ -1,0 +1,6 @@
+{
+  "name": "1BAI303 Bank Token Queue Lab",
+  "description": "Interactive Circular Queue visualizer, live 6-option bank menu simulator, strict C11 main.c source code, and 12-part capstone report for 1BAI303 Data Structures and Applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
